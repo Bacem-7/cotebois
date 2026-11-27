@@ -32,7 +32,7 @@ const PROFILE = {
     instagram: "https://www.instagram.com/cote.bois",
     facebook:  "", linkedin: "", tiktok: "", youtube: "", x: "", snapchat: "", telegram: ""
   },
-  gallery: ["images/work-1.jpg", "images/work-2.jpg", "images/work-3.jpg"]
+  gallery: ["images/work-1.jpg", "images/work-2.jpg", "images/work-3.mp4"]
 };
 
 if (typeof module !== "undefined") module.exports = PROFILE;
