@@ -1,6 +1,6 @@
 const PROFILE = {
   defaultLang: "fr",                      // "fr" | "ar" | "en"
-  firstName: "Côté Bois",
+  firstName: "Cote Bois",
   lastName:  "",
   title: {
     fr: "Magasin de meubles et comptoirs",
@@ -16,8 +16,8 @@ const PROFILE = {
   available: false,                       // mets true pour afficher le badge "Disponible"
   cover:     "images/cover.jpg",
   photo:     "images/photo.jpg",
-  phone:     "",                          // ex: "+216XXXXXXXX"
-  whatsapp:  "",                          // ex: "216XXXXXXXX" (sans le +)
+  phone:     "+21697380429",                          // ex: "+216XXXXXXXX"
+  whatsapp:  "21697380429",                         // ex: "216XXXXXXXX" (sans le +)
   email:     "",
   website:   "https://cotebois.tn",
   address:   "Route Midoun km 4, Djerba, Houmt El Souk 4180, Tunisie",
