@@ -1,30 +1,32 @@
 const PROFILE = {
   defaultLang: "fr",                      // "fr" | "ar" | "en"
-  firstName: "Cote Bois",
+  firstName: "Côté Bois",
   lastName:  "",
   title: {
-    fr: "Magasin de meubles et comptoirs",
-    ar: "نجارة عامة وديكور · قاعة عرض",
-    en: "Furniture & counters store"
+    fr: "Menuiserie traditionnelle · Artisanat en bois",
+    ar: "نجارة تقليدية · حرف الخشب",
+    en: "Traditional carpentry · Wood crafts"
   },
   company: "",
   bio: {
-    fr: "Menuiserie générale & décor. Show room d'articles artisanaux en bois.",
-    ar: "نجارة عامة وديكور. قاعة عرض لمنتجات الخشب الحرفية.",
-    en: "General carpentry & decor. Showroom of handcrafted wooden items."
+    fr: "Menuiserie générale & décor. Spécialisés dans le mobilier et les articles artisanaux traditionnels en bois.",
+    ar: "نجارة عامة وديكور. مختصون في الأثاث والمنتجات الحرفية التقليدية من الخشب.",
+    en: "General carpentry & decor. Specialised in traditional wooden furniture and handcrafted items."
   },
   available: false,                       // mets true pour afficher le badge "Disponible"
   cover:     "images/cover.jpg",
   photo:     "images/photo.jpg",
-  phone:     "+21697380429",                          // ex: "+216XXXXXXXX"
-  whatsapp:  "21697380429",                         // ex: "216XXXXXXXX" (sans le +)
+  phone:     "+21697380429",
+  whatsapp:  "",                          // ex: "21697380429" (sans le +)
   email:     "",
   website:   "https://cotebois.tn",
   address:   "Route Midoun km 4, Djerba, Houmt El Souk 4180, Tunisie",
   services: [
-    { fr: "Menuiserie générale", ar: "نجارة عامة", en: "General carpentry" },
+    { fr: "Menuiserie traditionnelle", ar: "نجارة تقليدية", en: "Traditional carpentry" },
+    { fr: "Mobilier artisanal en bois", ar: "أثاث خشبي حرفي", en: "Handcrafted wooden furniture" },
+    { fr: "Salon arabe traditionnel", ar: "جلسة عربية تقليدية", en: "Traditional Arabic seating" },
+    { fr: "Coffres et objets en bois", ar: "صناديق وتحف من الخشب", en: "Wooden chests & decor items" },
     { fr: "Décoration", ar: "ديكور", en: "Decor" },
-    { fr: "Meubles et comptoirs", ar: "أثاث وكونتوارات", en: "Furniture & counters" },
     { fr: "Show room artisanat en bois", ar: "قاعة عرض حرف الخشب", en: "Wood crafts showroom" }
   ],
   whatsappText: { fr: "Bonjour, je vous contacte depuis votre carte.", ar: "مرحبا، نتواصل معاك من البطاقة.", en: "Hello, I'm contacting you from your card." },
