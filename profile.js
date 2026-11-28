@@ -32,7 +32,7 @@ const PROFILE = {
   whatsappText: { fr: "Bonjour, je vous contacte depuis votre carte.", ar: "مرحبا، نتواصل معاك من البطاقة.", en: "Hello, I'm contacting you from your card." },
   social: {
     instagram: "https://www.instagram.com/cote.bois",
-    threads:   "https://www.threads.com/@cote.bois",
+    x:   "https://www.threads.com/@cote.bois",
     facebook:  "", linkedin: "", tiktok: "", youtube: "", x: "", snapchat: "", telegram: ""
   },
   gallery: ["images/work-1.jpg", "images/work-2.jpg", "images/work-3.mp4"]
