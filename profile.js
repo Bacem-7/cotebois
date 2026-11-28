@@ -13,11 +13,11 @@ const PROFILE = {
     ar: "نجارة عامة وديكور. مختصون في الأثاث والمنتجات الحرفية التقليدية من الخشب.",
     en: "General carpentry & decor. Specialised in traditional wooden furniture and handcrafted items."
   },
-  available: false,                       // mets true pour afficher le badge "Disponible"
+  available: false,
   cover:     "images/cover.jpg",
   photo:     "images/photo.jpg",
   phone:     "+21697380429",
-  whatsapp:  "21697380429",                          // ex: "21697380429" (sans le +)
+  whatsapp:  "21697380429",               // sans le +
   email:     "",
   website:   "https://cotebois.tn",
   address:   "Route Midoun km 4, Djerba, Houmt El Souk 4180, Tunisie",
@@ -32,7 +32,7 @@ const PROFILE = {
   whatsappText: { fr: "Bonjour, je vous contacte depuis votre carte.", ar: "مرحبا، نتواصل معاك من البطاقة.", en: "Hello, I'm contacting you from your card." },
   social: {
     instagram: "https://www.instagram.com/cote.bois",
-    x:   "https://www.threads.com/@cote.bois",
+    threads:   "https://www.threads.com/@cote.bois",
     facebook:  "", linkedin: "", tiktok: "", youtube: "", x: "", snapchat: "", telegram: ""
   },
   gallery: ["images/work-1.jpg", "images/work-2.jpg", "images/work-3.mp4"]
